@@ -3,11 +3,13 @@ public class Aluno {
     private String nome;
     private int idade;
     private String matricula;
+    private String telefone;
 
-    public Aluno(String nome, int idade, String matricula) {
+    public Aluno(String nome, int idade, String matricula, String telefone) {
         this.nome = nome;
         this.idade = idade;
         this.matricula = matricula;
+        this.telefone = telefone;
     }
 
     public String getNome() {
@@ -22,13 +24,18 @@ public class Aluno {
         return matricula;
     }
 
+    public String getTelefone() {
+        return telefone;
+    }
+
+
     @Override
     public String toString() {
         return "Aluno{" +
                 "nome='" + nome + '\'' +
                 ", idade=" + idade +
                 ", matricula='" + matricula + '\'' +
+                ", telefone='" + telefone + '\'' +
                 '}';
     }
-
 }
